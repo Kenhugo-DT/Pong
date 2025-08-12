@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Pong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="start-screen" class="overlay">
+            <h1>Pong</h1>
+            <p>Press SPACE to Start</p>
+            <div class="controls">
+                <div class="control-group">
+                    <label for="difficulty">Difficulty:</label>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="normal" selected>Normal</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="game-mode">Mode:</label>
+                    <select id="game-mode">
+                        <option value="1p">1 Player vs AI</option>
+                        <option value="2p">2 Players</option>
+                    </select>
+                </div>
+            </div>
+            <div class="instructions">
+                <h2>Controls</h2>
+                <p><strong>Left Paddle:</strong> W / S</p>
+                <p><strong>Right Paddle (2P):</strong> Arrow Up / Arrow Down</p>
+                <p><strong>Touch:</strong> Drag on the left/right side of the screen.</p>
+            </div>
+        </div>
+        <div id="game-over-screen" class="overlay" style="display: none;">
+            <h1 id="winner-text"></h1>
+            <p>Press R to Restart</p>
+        </div>
+        <div id="hud" style="display: none;">
+            <div id="score">
+                <span id="player1-score">0</span> - <span id="player2-score">0</span>
+            </div>
+            <div id="game-info">
+                <span id="hud-difficulty">Normal</span> | <span id="hud-mode">1P vs AI</span>
+            </div>
+        </div>
+        <div id="countdown" class="overlay" style="display: none;">
+            <h1 id="countdown-text">3</h1>
+        </div>
+    </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
